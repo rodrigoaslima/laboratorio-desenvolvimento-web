@@ -1,0 +1,89 @@
+:root {
+  font-family:
+    'Segoe UI', 'Trebuchet MS', Verdana, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  color: #22413f;
+  background:
+    radial-gradient(circle at top left, rgba(245, 188, 108, 0.28), transparent 34%),
+    radial-gradient(circle at top right, rgba(11, 110, 103, 0.16), transparent 28%),
+    linear-gradient(180deg, #fffaf2 0%, #f6f1e7 100%);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --text-strong: #123e3b;
+  --muted: #5c716f;
+  --accent: #0b6e67;
+  --surface: rgba(255, 252, 247, 0.88);
+  --card-soft: rgba(250, 244, 233, 0.86);
+  --border: rgba(18, 62, 59, 0.12);
+  --shadow: 0 24px 48px rgba(60, 48, 24, 0.08);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+body::before {
+  content: '';
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  background-image:
+    linear-gradient(rgba(18, 62, 59, 0.025) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(18, 62, 59, 0.025) 1px, transparent 1px);
+  background-size: 34px 34px;
+  mask-image: linear-gradient(180deg, rgba(0, 0, 0, 0.45), transparent 80%);
+}
+
+a {
+  color: inherit;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+h1,
+h2 {
+  font-family: Georgia, 'Times New Roman', serif;
+  line-height: 1.05;
+  color: var(--text-strong);
+  margin: 0;
+}
+
+h1 {
+  font-size: clamp(2.4rem, 6vw, 4.6rem);
+  max-width: 11ch;
+}
+
+h2 {
+  font-size: clamp(1.55rem, 2.6vw, 2.2rem);
+}
+
+p,
+li,
+input,
+button,
+select {
+  font-size: 1rem;
+}
+
+code {
+  font-family: 'Cascadia Code', 'Fira Code', Consolas, monospace;
+  padding: 2px 6px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.72);
+}
